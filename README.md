@@ -1,6 +1,6 @@
 <img width="2089" height="753" alt="cv-banner-sevgi" src="https://github.com/user-attachments/assets/8af79ed1-91ef-424c-9fe7-bc4673631ce8" />
 
-# Nubar Sefa Yılmaz (2007 DEN BERİ BURADA)
+# Nubar Sefa Yılmaz ------ (2007 DEN BERİ BURADA)------
 
 ### Web Developer • Java Developer • Webmaster • Network & DC Systems • Digital Projects
 
@@ -22,7 +22,7 @@ Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok
 
 - Web geliştirme ve webmaster çalışmaları
 - PHP / MySQL tabanlı özel web uygulamaları
-- Java geliştirme
+- Java geliştirme 
 - HTML5, CSS3 ve JavaScript
 - Responsive / mobil uyumlu arayüzler
 - Admin ve kullanıcı panelleri
