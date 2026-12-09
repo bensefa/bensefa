@@ -44,7 +44,7 @@ Türkiye'deki üreticiler ile alıcıları buluşturan dijital pazar platformu. 
 Yapay zekâ destekli Android fotoğraf galerisi. Doğal dille görsel arama, nesne, yüz ve metin tanıma, akıllı fotoğraf yönetimi ve yerel analiz özellikleri üzerine geliştirilmektedir. Proje deposu tanıtım amaçlıdır; kaynak kodu ve yapay zekâ modelleri paylaşılmamaktadır.
 
 ### 🏗️ [Bifbau](https://github.com/bensefa/bifbau)
-**Canlı:** https://bifbau.de/
+**Canlı:** https://bifbau.de/ · [Diğer adres](https://bifbau.com/)
 
 Çok dilli, uluslararası faaliyet gösteren kurumsal firma web sitesi. Farklı ülkelerden ziyaretçilere yönelik kurumsal tanıtım, hizmet sunumu ve erişilebilir web deneyimi için tasarlanan proje.
 
@@ -69,7 +69,7 @@ Samsun’daki mimari tasarım, iç mimari ve doğal ahşap/mobilya uygulamaları
 Futbol odaklı topluluk ve sözlük akışı. Başlıklar altında yorumlar, üye profilleri, takip ve favori özellikleri, yönetici içerik denetimi, paylaşım bağlantıları, mobil uyumlu tasarım ve PWA altyapısı.
 
 ### 📣 [Van Reklam](https://github.com/bensefa/vanreklam)
-**Canlı:** https://vanreklam.com/
+**Canlı:** https://vanreklam.com/ · [Diğer adres](https://vanreklam.tr/)
 
 Kurumsal web tasarım, reklam ve dijital hizmetler sitesi. Responsive tasarım, yönetilebilir içerik alanları, teknik SEO, Schema ve AI/LLM optimizasyonları.
 
@@ -118,7 +118,7 @@ Mobilya sektörü için marka ve ürün sunumuna odaklanan responsive kurumsal w
 Mobilya sektörü için modern, responsive, ürün ve hizmet sunumu, kullanılabilirlik, SEO ve performans odaklı kurumsal web projesi.
 
 ### 📺 [Van Ekran Tamiri](https://github.com/bensefa/vanekrantamiri)
-**Canlı:** https://vanekrantamiri.tr/
+**Canlı:** https://vanekrantamiri.tr/ · [Diğer adres](https://vanekrantamir.tr/)
 
 Telefon, televizyon, bilgisayar ve tablet ekran tamiri hizmetleri için cihaz ve hizmet odaklı sayfalar, mobil uyumlu tasarım ve yerel SEO altyapısı.
 
@@ -151,6 +151,22 @@ Samsun Mobilya’nın özel üretim mobilya ve iç mekân projeleri için görse
 ### [Van Bilim Kalesi](https://vanbilimkalesi.com/)
 
 YKS ve LGS hazırlık programlarını tanıtan eğitim sitesinin ana sayfasını yeniden tasarladım. İçerik yönetim panelini yeni sayfa düzenine uyarlamak üzerine çalıştım.
+
+### [Erciş Halı Yıkama](https://ercishaliyikama.com/)
+
+Halı yıkama fabrikasının hizmetlerini, yıkama sürecini ve adresten teslim alma seçeneklerini tanıtan web sitesi.
+
+### [Girişim Tekstil](https://girisimtekstil.com/)
+
+İş elbiseleri ve kurumsal giyim ürünleri için katalog ve teklif talep sayfaları. [Diğer adres](https://vaniselbiseleri.com/)
+
+### [Van Boyacı](https://vanboyaci.tr/)
+
+Van’da boya ustası arayan ziyaretçilere yönelik hizmet tanıtım sitesi.
+
+### [Van Kombici](https://vankombici.tr/)
+
+Van’da kombi servisi, bakım ve onarım hizmetlerini tanıtan web sitesi.
 
 ## 💻 Teknolojiler
 
