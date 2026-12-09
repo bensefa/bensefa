@@ -88,7 +88,8 @@ Web tasarım, dijital ajans hizmetleri ve özel mobil uygulama geliştirme hizme
 
 Elektrik, otomasyon, PLC, motor sürücü, CNC ve lazer hizmetlerini tanıtan; hizmet sayfaları ve Van odaklı yerel SEO içeren kurumsal web sitesi.
 
-### 🪑 [Van Mobilya](https://vanmobilya.tr/)
+### 🪑 [Van Mobilya](https://github.com/bensefa/vanmobilya)
+**Canlı:** https://vanmobilya.tr/
 
 Van’da mobilya sektörüne yönelik web sitesi projesi.
 
@@ -132,39 +133,48 @@ Van’daki temizlik hizmetlerini tanıtan, mobil uyumlu ve yerel aramalara yöne
 
 Halı yıkama hizmetlerini tanıtan, mobil uyumlu kurumsal site. Teknik SEO ve reklam uyumluluğu için düzenlenmiştir.
 
-### [Van SEO Analiz Aracı](https://seo.vanwebsite.tr/)
+### [Van SEO Analiz Aracı](https://github.com/bensefa/van-seo-analiz-araci)
+**Canlı:** https://seo.vanwebsite.tr/
 
 Van Web Site için geliştirdiğim Node.js ve MySQL tabanlı teknik SEO aracı. Site sahipleri, kontrol sonuçlarını grafiklerle inceleyebiliyor ve her bulgunun teknik açıklamasını okuyabiliyor.
 
-### [CY Teknoloji](https://vanyazicitoner.tr/)
+### [CY Teknoloji](https://github.com/bensefa/cy-teknoloji)
+**Canlı:** https://vanyazicitoner.tr/
 
 Van’da yazıcı ve toner arayan müşteriler için ürün kataloğu ve mağaza arayüzü tasarladım. Yönetim panelinde ürünlerin, stokların ve satışların takibine odaklandım.
 
-### [DADSAZ](https://dadsaz.org/)
+### [DADSAZ](https://github.com/bensefa/dadsaz)
+**Canlı:** https://dadsaz.org/
 
 Hukuk araştırmaları ve eğitimi alanında çalışan derneğin Kürtçe web sitesini geliştirdim. Haberler, seminerler, atölyeler ve kurslar için ayrı içerik alanları ve bir yönetim paneli hazırladım.
 
-### [Sam Design](https://samdesign.com.tr/)
+### [Sam Design](https://github.com/bensefa/samdesign)
+**Canlı:** https://samdesign.com.tr/
 
 Samsun Mobilya’nın özel üretim mobilya ve iç mekân projeleri için görsel ağırlıklı bir portföy sitesi tasarladım. Ana sayfadaki geçişli görsellerden mutfak, yatak odası ve yaşam alanı tasarımlarına ulaşılabiliyor.
 
-### [Van Bilim Kalesi](https://vanbilimkalesi.com/)
+### [Van Bilim Kalesi](https://github.com/bensefa/vanbilimkalesi)
+**Canlı:** https://vanbilimkalesi.com/
 
 YKS ve LGS hazırlık programlarını tanıtan eğitim sitesinin ana sayfasını yeniden tasarladım. İçerik yönetim panelini yeni sayfa düzenine uyarlamak üzerine çalıştım.
 
-### [Erciş Halı Yıkama](https://ercishaliyikama.com/)
+### [Erciş Halı Yıkama](https://github.com/bensefa/ercishaliyikama)
+**Canlı:** https://ercishaliyikama.com/
 
 Halı yıkama fabrikasının hizmetlerini, yıkama sürecini ve adresten teslim alma seçeneklerini tanıtan web sitesi.
 
-### [Girişim Tekstil](https://girisimtekstil.com/)
+### [Girişim Tekstil](https://github.com/bensefa/girisimtekstil)
+**Canlı:** https://girisimtekstil.com/
 
 İş elbiseleri ve kurumsal giyim ürünleri için katalog ve teklif talep sayfaları. [Diğer adres](https://vaniselbiseleri.com/)
 
-### [Van Boyacı](https://vanboyaci.tr/)
+### [Van Boyacı](https://github.com/bensefa/vanboyaci)
+**Canlı:** https://vanboyaci.tr/
 
 Van’da boya ustası arayan ziyaretçilere yönelik hizmet tanıtım sitesi.
 
-### [Van Kombici](https://vankombici.tr/)
+### [Van Kombici](https://github.com/bensefa/vankombici)
+**Canlı:** https://vankombici.tr/
 
 Van’da kombi servisi, bakım ve onarım hizmetlerini tanıtan web sitesi.
 
