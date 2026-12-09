@@ -88,6 +88,10 @@ Web tasarım, dijital ajans hizmetleri ve özel mobil uygulama geliştirme hizme
 
 Elektrik, otomasyon, PLC, motor sürücü, CNC ve lazer hizmetlerini tanıtan; hizmet sayfaları ve Van odaklı yerel SEO içeren kurumsal web sitesi.
 
+### 🪑 [Van Mobilya](https://vanmobilya.tr/)
+
+Van’da mobilya sektörüne yönelik web sitesi projesi.
+
 ### 🧼 [Van Dilek Halı Yıkama](https://github.com/bensefa/vandilekhaliyikama)
 **Canlı:** https://vandilekhaliyikama.com/
 
