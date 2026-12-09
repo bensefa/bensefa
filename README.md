@@ -33,45 +33,60 @@ Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok
 
 ## 🚀 Öne Çıkan Projeler
 
-### 📱 [Akıllı Galeri](https://github.com/bensefa/akilli-galeri)
-**Durum:** Aktif geliştirme · Android / Kotlin
-
-Yapay zekâ destekli Android fotoğraf galerisi. Doğal dille görsel arama, nesne, yüz ve metin tanıma, akıllı fotoğraf yönetimi ve yerel analiz özellikleri üzerine geliştirilmektedir. Proje deposu tanıtım amaçlıdır; kaynak kodu ve yapay zekâ modelleri paylaşılmamaktadır.
-
 ### 🌱 [ŞeffafPazar](https://github.com/bensefa/seffafpazar)
 **Canlı:** https://seffafpazar.com/
 
 Türkiye'deki üreticiler ile alıcıları buluşturan dijital pazar platformu. Üretici/alıcı üyelik sistemi, özel yönetim panelleri, ürün onay süreçleri, mesajlaşma, üretici doğrulama, Türkiye haritası, PWA, SEO, Schema ve AI/LLM keşfedilebilirlik altyapısı.
 
-### 🪑 [Samsun Mobilya](https://github.com/bensefa/samsun-mobilya)
-**Canlı:** https://samsunmobilya.tr/
+### 📱 [Akıllı Galeri](https://github.com/bensefa/akilli-galeri)
+**Durum:** Aktif geliştirme · Android / Kotlin
 
-Samsun’daki mimari tasarım, iç mimari ve doğal ahşap/mobilya uygulamalarını tanıtan kurumsal web projesi. Ürün kataloğu, mobilya hizmet sayfaları, PWA ve yerel SEO çalışmaları. Depo tanıtım amaçlıdır; kaynak kodu ve yönetim paneli paylaşılmamaktadır.
-
-### 📋 [İş Takibi - Hatırlatıcı](https://github.com/bensefa/is-takibi-hatirlatici)
-**Durum:** Kapalı test · Android
-
-İş ve notları kişi/kurumla ilişkilendirerek tarih, erken hatırlatma, iş durumu ve tahsilat bilgileriyle takip etmeye yönelik Android uygulaması. Çoklu dil, aylık raporlar, geri dönüşüm kutusu ve isteğe bağlı reklam izleyerek destek olma seçeneği içerir. Depo tanıtım amaçlıdır; kaynak kodu ve imzalama anahtarları paylaşılmamaktadır.
+Yapay zekâ destekli Android fotoğraf galerisi. Doğal dille görsel arama, nesne, yüz ve metin tanıma, akıllı fotoğraf yönetimi ve yerel analiz özellikleri üzerine geliştirilmektedir. Proje deposu tanıtım amaçlıdır; kaynak kodu ve yapay zekâ modelleri paylaşılmamaktadır.
 
 ### 🏗️ [Bifbau](https://github.com/bensefa/bifbau)
 **Canlı:** https://bifbau.de/
 
 Çok dilli, uluslararası faaliyet gösteren kurumsal firma web sitesi. Farklı ülkelerden ziyaretçilere yönelik kurumsal tanıtım, hizmet sunumu ve erişilebilir web deneyimi için tasarlanan proje.
 
+### 🪑 [Samsun Mobilya](https://github.com/bensefa/samsun-mobilya)
+**Canlı:** https://samsunmobilya.tr/
+
+Samsun’daki mimari tasarım, iç mimari ve doğal ahşap/mobilya uygulamalarını tanıtan kurumsal web projesi. Ürün kataloğu, mobilya hizmet sayfaları, PWA ve yerel SEO çalışmaları. Depo tanıtım amaçlıdır; kaynak kodu ve yönetim paneli paylaşılmamaktadır.
+
+### 💐 [Van Çiçekçi](https://github.com/bensefa/vancicekci)
+**Canlı:** https://vancicekci.tr/
+
+Çiçek ürün ve seçeneklerini tanıtan, siparişi telefon üzerinden alan ve WhatsApp iletişim bağlantıları içeren yerel işletme sitesi.
+
+### 📋 [İş Takibi - Hatırlatıcı](https://github.com/bensefa/is-takibi-hatirlatici)
+**Durum:** Kapalı test · Android
+
+İş ve notları kişi/kurumla ilişkilendirerek tarih, erken hatırlatma, iş durumu ve tahsilat bilgileriyle takip etmeye yönelik Android uygulaması. Çoklu dil, aylık raporlar, geri dönüşüm kutusu ve isteğe bağlı reklam izleyerek destek olma seçeneği içerir. Depo tanıtım amaçlıdır; kaynak kodu ve imzalama anahtarları paylaşılmamaktadır.
+
 ### ⚽ [Ekşi Futbol](https://github.com/bensefa/eksifutbol)
 **Canlı:** https://eksifutbol.com/
 
 Futbol odaklı topluluk ve sözlük akışı. Başlıklar altında yorumlar, üye profilleri, takip ve favori özellikleri, yönetici içerik denetimi, paylaşım bağlantıları, mobil uyumlu tasarım ve PWA altyapısı.
+
+### 📣 [Van Reklam](https://github.com/bensefa/vanreklam)
+**Canlı:** https://vanreklam.com/
+
+Kurumsal web tasarım, reklam ve dijital hizmetler sitesi. Responsive tasarım, yönetilebilir içerik alanları, teknik SEO, Schema ve AI/LLM optimizasyonları.
 
 ### ✒️ [VanKaligrafi](https://github.com/bensefa/vankaligrafi)
 **Canlı:** https://vankaligrafi.com/
 
 Kaligrafi çalışma sayfaları, çoklu font sistemi, canlı önizleme, üyelik, kullanıcı hesabı ve özel admin paneli içeren web uygulaması.
 
-### 📣 [Van Reklam](https://github.com/bensefa/vanreklam)
-**Canlı:** https://vanreklam.com/
+### 🌐 [VanWebsite Dijital Ajans](https://github.com/bensefa/vanwebsite)
+**Canlı:** https://vanwebsite.tr/
 
-Kurumsal web tasarım, reklam ve dijital hizmetler sitesi. Responsive tasarım, yönetilebilir içerik alanları, teknik SEO, Schema ve AI/LLM optimizasyonları.
+Web tasarım, dijital ajans hizmetleri ve özel mobil uygulama geliştirme hizmetlerini tanıtan kurumsal site. Paket seçici, hizmet sayfaları ve teklif yönlendirmeleri içerir.
+
+### ⚡ [Van Elektrikçi](https://github.com/bensefa/vanelektrikci)
+**Canlı:** https://vanelektrikci.tr/
+
+Elektrik, otomasyon, PLC, motor sürücü, CNC ve lazer hizmetlerini tanıtan; hizmet sayfaları ve Van odaklı yerel SEO içeren kurumsal web sitesi.
 
 ### 🧼 [Van Dilek Halı Yıkama](https://github.com/bensefa/vandilekhaliyikama)
 **Canlı:** https://vandilekhaliyikama.com/
@@ -98,30 +113,15 @@ Mobilya sektörü için marka ve ürün sunumuna odaklanan responsive kurumsal w
 
 Mobilya sektörü için modern, responsive, ürün ve hizmet sunumu, kullanılabilirlik, SEO ve performans odaklı kurumsal web projesi.
 
-### 🌐 [VanWebsite Dijital Ajans](https://github.com/bensefa/vanwebsite)
-**Canlı:** https://vanwebsite.tr/
-
-Web tasarım, dijital ajans hizmetleri ve özel mobil uygulama geliştirme hizmetlerini tanıtan kurumsal site. Paket seçici, hizmet sayfaları ve teklif yönlendirmeleri içerir.
-
 ### 📺 [Van Ekran Tamiri](https://github.com/bensefa/vanekrantamiri)
 **Canlı:** https://vanekrantamiri.tr/
 
 Telefon, televizyon, bilgisayar ve tablet ekran tamiri hizmetleri için cihaz ve hizmet odaklı sayfalar, mobil uyumlu tasarım ve yerel SEO altyapısı.
 
-### ⚡ [Van Elektrikçi](https://github.com/bensefa/vanelektrikci)
-**Canlı:** https://vanelektrikci.tr/
-
-Elektrik, otomasyon, PLC, motor sürücü, CNC ve lazer hizmetlerini tanıtan; hizmet sayfaları ve Van odaklı yerel SEO içeren kurumsal web sitesi.
-
 ### 🧹 [Van Temizlik](https://github.com/bensefa/vantemizlik)
 **Canlı:** https://vantemizlik.tr/
 
 Van’daki temizlik hizmetlerini tanıtan, mobil uyumlu ve yerel aramalara yönelik içeriklerle hazırlanan kurumsal web sitesi.
-
-### 💐 [Van Çiçekçi](https://github.com/bensefa/vancicekci)
-**Canlı:** https://vancicekci.tr/
-
-Çiçek ürün ve seçeneklerini tanıtan, siparişi telefon üzerinden alan ve WhatsApp iletişim bağlantıları içeren yerel işletme sitesi.
 
 ### 🧺 [Yalçınkaya Halı Yıkama](https://github.com/bensefa/yalcinkayahaliyikama)
 **Canlı:** https://yalcinkayahaliyikama.com/
