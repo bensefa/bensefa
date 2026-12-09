@@ -33,26 +33,6 @@ Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok
 
 ## 🚀 Öne Çıkan Projeler
 
-### [Van SEO Analiz Aracı](https://seo.vanwebsite.tr/)
-
-Van Web Site için geliştirdiğim Node.js ve MySQL tabanlı teknik SEO aracı. Site sahipleri, kontrol sonuçlarını grafiklerle inceleyebiliyor ve her bulgunun teknik açıklamasını okuyabiliyor.
-
-### [CY Teknoloji](https://vanyazicitoner.tr/)
-
-Van’da yazıcı ve toner arayan müşteriler için ürün kataloğu ve mağaza arayüzü tasarladım. Yönetim panelinde ürünlerin, stokların ve satışların takibine odaklandım.
-
-### [DADSAZ](https://dadsaz.org/)
-
-Hukuk araştırmaları ve eğitimi alanında çalışan derneğin Kürtçe web sitesini geliştirdim. Haberler, seminerler, atölyeler ve kurslar için ayrı içerik alanları ve bir yönetim paneli hazırladım.
-
-### [Sam Design](https://samdesign.com.tr/)
-
-Samsun Mobilya’nın özel üretim mobilya ve iç mekân projeleri için görsel ağırlıklı bir portföy sitesi tasarladım. Ana sayfadaki geçişli görsellerden mutfak, yatak odası ve yaşam alanı tasarımlarına ulaşılabiliyor.
-
-### [Van Bilim Kalesi](https://vanbilimkalesi.com/)
-
-YKS ve LGS hazırlık programlarını tanıtan eğitim sitesinin ana sayfasını yeniden tasarladım. İçerik yönetim panelini yeni sayfa düzenine uyarlamak üzerine çalıştım.
-
 ### 📱 [Akıllı Galeri](https://github.com/bensefa/akilli-galeri)
 **Durum:** Aktif geliştirme · Android / Kotlin
 
@@ -147,6 +127,26 @@ Van’daki temizlik hizmetlerini tanıtan, mobil uyumlu ve yerel aramalara yöne
 **Canlı:** https://yalcinkayahaliyikama.com/
 
 Halı yıkama hizmetlerini tanıtan, mobil uyumlu kurumsal site. Teknik SEO ve reklam uyumluluğu için düzenlenmiştir.
+
+### [Van SEO Analiz Aracı](https://seo.vanwebsite.tr/)
+
+Van Web Site için geliştirdiğim Node.js ve MySQL tabanlı teknik SEO aracı. Site sahipleri, kontrol sonuçlarını grafiklerle inceleyebiliyor ve her bulgunun teknik açıklamasını okuyabiliyor.
+
+### [CY Teknoloji](https://vanyazicitoner.tr/)
+
+Van’da yazıcı ve toner arayan müşteriler için ürün kataloğu ve mağaza arayüzü tasarladım. Yönetim panelinde ürünlerin, stokların ve satışların takibine odaklandım.
+
+### [DADSAZ](https://dadsaz.org/)
+
+Hukuk araştırmaları ve eğitimi alanında çalışan derneğin Kürtçe web sitesini geliştirdim. Haberler, seminerler, atölyeler ve kurslar için ayrı içerik alanları ve bir yönetim paneli hazırladım.
+
+### [Sam Design](https://samdesign.com.tr/)
+
+Samsun Mobilya’nın özel üretim mobilya ve iç mekân projeleri için görsel ağırlıklı bir portföy sitesi tasarladım. Ana sayfadaki geçişli görsellerden mutfak, yatak odası ve yaşam alanı tasarımlarına ulaşılabiliyor.
+
+### [Van Bilim Kalesi](https://vanbilimkalesi.com/)
+
+YKS ve LGS hazırlık programlarını tanıtan eğitim sitesinin ana sayfasını yeniden tasarladım. İçerik yönetim panelini yeni sayfa düzenine uyarlamak üzerine çalıştım.
 
 ## 💻 Teknolojiler
 
