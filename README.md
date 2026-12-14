@@ -13,6 +13,7 @@ Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![SEO](https://img.shields.io/badge/Technical_SEO-4285F4?style=flat-square&logo=google&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -22,7 +23,13 @@ Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok
 - Web geliştirme ve webmaster çalışmaları
 - PHP / MySQL tabanlı özel web uygulamaları
 - Java geliştirme 
-- HTML5, CSS3 ve JavaScript
+- HTML5, CSS3, JavaScript ve TypeScript ile arayüz geliştirme
+- Laravel, React, Flask ve Next.js ile web uygulamaları geliştirme
+- Smarty ile şablon geliştirme
+- SQL ile sorgulama ve MySQL, SQLite, PostgreSQL ile veritabanı yönetimi
+- Open Journal Systems (OJS) ile akademik dergi yayıncılığı
+- Belge türü tanımları (DTD) ve zengin metin editörleri
+- DOCX, JATS XML, HTML, LaTeX ve PDF biçimleri arasında belge dönüştürme
 - Responsive / mobil uyumlu arayüzler
 - Admin ve kullanıcı panelleri
 - Teknik SEO ve Schema.org
@@ -240,7 +247,16 @@ Van’da yazlık ev seçeneklerini araştıranlara yönelik web projesi.
 
 ## 💻 Teknolojiler
 
-`PHP` · `MySQL` · `Java` · `HTML5` · `CSS3` · `JavaScript` · `Responsive Design` · `PWA` · `Technical SEO` · `Schema.org` · `AI/LLM Optimization`
+| Alan | Teknolojiler ve araçlar |
+| --- | --- |
+| Programlama dilleri | PHP, Java, JavaScript, TypeScript |
+| Web arayüzleri | HTML5, CSS3, Responsive Design, PWA |
+| Çerçeveler ve kütüphaneler | Laravel, React, Flask, Next.js |
+| Şablon motoru | Smarty |
+| Veritabanları ve sorgulama | SQL, MySQL, SQLite, PostgreSQL |
+| Dijital yayıncılık | OJS, DTD, zengin metin editörleri |
+| Belge dönüştürme | DOCX, JATS XML, HTML, LaTeX, PDF |
+| Arama görünürlüğü | Technical SEO, Schema.org, AI/LLM Optimization |
 
 ## 🎯 Çalışma Yaklaşımım
 
