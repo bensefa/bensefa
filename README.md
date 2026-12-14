@@ -178,6 +178,66 @@ Van’da boya ustası arayan ziyaretçilere yönelik hizmet tanıtım sitesi.
 
 Van’da kombi servisi, bakım ve onarım hizmetlerini tanıtan web sitesi.
 
+### 🧰 [Van Teknik Servis](https://vanteknikservis.tr/)
+**Canlı:** https://vanteknikservis.tr/
+
+Van’da beyaz eşya arızaları için teknik servis seçeneklerini tanıtan web sitesi.
+
+### 🪟 [Van Cam](https://vancam.tr/)
+**Canlı:** https://vancam.tr/
+
+Cam ve cam balkon uygulamalarını incelemek isteyenler için hazırlanan hizmet sitesi.
+
+### 🔑 [Van Çilingir](https://vancilingir.tr/)
+**Canlı:** https://vancilingir.tr/
+
+Van’da kapı açma ve kilit değişimi hizmetlerini tanıtan web sitesi.
+
+### ⚡ [Van Elektrik](https://vanelektrik.tr/)
+**Canlı:** https://vanelektrik.tr/
+
+Elektrik tesisatı ve arıza hizmetleri hakkında bilgi veren yerel hizmet sitesi.
+
+### 🏪 [Van Ticaret](https://vanticaret.tr/)
+**Canlı:** https://vanticaret.tr/
+
+Van’daki ticari faaliyetlere ve yerel işletmelere yönelik web projesi.
+
+### 🏗️ [Van İnşaat](https://vaninsaat.tr/)
+**Canlı:** https://vaninsaat.tr/
+
+Van’da inşaat ve yapı hizmetlerini tanıtan sektör sitesi.
+
+### 🛏️ [Van Oda](https://vanoda.tr/)
+**Canlı:** https://vanoda.tr/
+
+Van’da oda ve konaklama seçenekleri arayanlara yönelik web projesi.
+
+### 🏢 [Van Daire](https://vandaire.tr/)
+**Canlı:** https://vandaire.tr/
+
+Van’da daire arayanlara yönelik konut projesi.
+
+### 🛠️ [Van Tamirci](https://vantamirci.tr/)
+**Canlı:** https://vantamirci.tr/
+
+Van’da tamir ve bakım hizmeti arayanlara yönelik web sitesi.
+
+### 🌾 [Van Tarla](https://vantarla.tr/)
+**Canlı:** https://vantarla.tr/
+
+Van’da tarla ve arazi arayanlara yönelik gayrimenkul sitesi.
+
+### 👷 [Van Usta](https://vanusta.tr/)
+**Canlı:** https://vanusta.tr/
+
+Van’da farklı iş kollarından usta arayanlar için hazırlanan hizmet sitesi.
+
+### 🏡 [Van Yazlık](https://vanyazlik.tr/)
+**Canlı:** https://vanyazlik.tr/
+
+Van’da yazlık ev seçeneklerini araştıranlara yönelik web projesi.
+
 ## 💻 Teknolojiler
 
 `PHP` · `MySQL` · `Java` · `HTML5` · `CSS3` · `JavaScript` · `Responsive Design` · `PWA` · `Technical SEO` · `Schema.org` · `AI/LLM Optimization`
