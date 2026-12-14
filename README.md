@@ -178,62 +178,62 @@ Van’da boya ustası arayan ziyaretçilere yönelik hizmet tanıtım sitesi.
 
 Van’da kombi servisi, bakım ve onarım hizmetlerini tanıtan web sitesi.
 
-### 🧰 [Van Teknik Servis](https://vanteknikservis.tr/)
+### 🧰 [Van Teknik Servis](https://github.com/bensefa/vanteknikservis)
 **Canlı:** https://vanteknikservis.tr/
 
 Van’da beyaz eşya arızaları için teknik servis seçeneklerini tanıtan web sitesi.
 
-### 🪟 [Van Cam](https://vancam.tr/)
+### 🪟 [Van Cam](https://github.com/bensefa/vancam)
 **Canlı:** https://vancam.tr/
 
 Cam ve cam balkon uygulamalarını incelemek isteyenler için hazırlanan hizmet sitesi.
 
-### 🔑 [Van Çilingir](https://vancilingir.tr/)
+### 🔑 [Van Çilingir](https://github.com/bensefa/vancilingir)
 **Canlı:** https://vancilingir.tr/
 
 Van’da kapı açma ve kilit değişimi hizmetlerini tanıtan web sitesi.
 
-### ⚡ [Van Elektrik](https://vanelektrik.tr/)
+### ⚡ [Van Elektrik](https://github.com/bensefa/vanelektrik)
 **Canlı:** https://vanelektrik.tr/
 
 Elektrik tesisatı ve arıza hizmetleri hakkında bilgi veren yerel hizmet sitesi.
 
-### 🏪 [Van Ticaret](https://vanticaret.tr/)
+### 🏪 [Van Ticaret](https://github.com/bensefa/vanticaret)
 **Canlı:** https://vanticaret.tr/
 
 Van’daki ticari faaliyetlere ve yerel işletmelere yönelik web projesi.
 
-### 🏗️ [Van İnşaat](https://vaninsaat.tr/)
+### 🏗️ [Van İnşaat](https://github.com/bensefa/vaninsaat)
 **Canlı:** https://vaninsaat.tr/
 
 Van’da inşaat ve yapı hizmetlerini tanıtan sektör sitesi.
 
-### 🛏️ [Van Oda](https://vanoda.tr/)
+### 🛏️ [Van Oda](https://github.com/bensefa/vanoda)
 **Canlı:** https://vanoda.tr/
 
 Van’da oda ve konaklama seçenekleri arayanlara yönelik web projesi.
 
-### 🏢 [Van Daire](https://vandaire.tr/)
+### 🏢 [Van Daire](https://github.com/bensefa/vandaire)
 **Canlı:** https://vandaire.tr/
 
 Van’da daire arayanlara yönelik konut projesi.
 
-### 🛠️ [Van Tamirci](https://vantamirci.tr/)
+### 🛠️ [Van Tamirci](https://github.com/bensefa/vantamirci)
 **Canlı:** https://vantamirci.tr/
 
 Van’da tamir ve bakım hizmeti arayanlara yönelik web sitesi.
 
-### 🌾 [Van Tarla](https://vantarla.tr/)
+### 🌾 [Van Tarla](https://github.com/bensefa/vantarla)
 **Canlı:** https://vantarla.tr/
 
 Van’da tarla ve arazi arayanlara yönelik gayrimenkul sitesi.
 
-### 👷 [Van Usta](https://vanusta.tr/)
+### 👷 [Van Usta](https://github.com/bensefa/vanusta)
 **Canlı:** https://vanusta.tr/
 
 Van’da farklı iş kollarından usta arayanlar için hazırlanan hizmet sitesi.
 
-### 🏡 [Van Yazlık](https://vanyazlik.tr/)
+### 🏡 [Van Yazlık](https://github.com/bensefa/vanyazlik)
 **Canlı:** https://vanyazlik.tr/
 
 Van’da yazlık ev seçeneklerini araştıranlara yönelik web projesi.
