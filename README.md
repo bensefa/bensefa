@@ -1,11 +1,11 @@
 <img width="2089" height="753" alt="cv-banner-sevgi" src="https://github.com/user-attachments/assets/8af79ed1-91ef-424c-9fe7-bc4673631ce8" />
 
-# Nubar Sefa Yılmaz 
+# Nubar Sefa Yılmaz ----0544 609 58 30----
 ### Web Developer • Java Developer • Webmaster • Network & DC Systems • Digital Projects
 
 Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok disiplinli bir teknik profesyonelim. Kurumsal web sitelerinden özel yönetim panellerine, üyelik sistemlerinden SEO ve AI/LLM keşfedilebilirlik çalışmalarına kadar uçtan uca dijital çözümler geliştiriyorum.
 
-## 🧰 Teknoloji & Uzmanlık (19 YILLIK SEKTÖR TECRÜBESİ)0544 609 58 30
+## 🧰 Teknoloji & Uzmanlık (19 YILLIK SEKTÖR TECRÜBESİ)
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
