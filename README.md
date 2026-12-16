@@ -5,7 +5,7 @@
 
 Web geliştirme, yazılım, sistem ve dijital projeler üzerinde çalışan çok disiplinli bir teknik profesyonelim. Kurumsal web sitelerinden özel yönetim panellerine, üyelik sistemlerinden SEO ve AI/LLM keşfedilebilirlik çalışmalarına kadar uçtan uca dijital çözümler geliştiriyorum.
 
-## 🧰 Teknoloji & Uzmanlık (19 YILLIK SEKTÖR TECRÜBESİ)
+## 🧰 Teknoloji & Uzmanlık (19 YILLIK SEKTÖR TECRÜBESİ)0544 609 58 30
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
